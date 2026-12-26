@@ -1,7 +1,7 @@
 {
   "ai": {
     "provider": "gemini",
-    "model": "gemini-3.8-flash",
+    "model": "gemini-3.5-flash-lite",
     "api_key_env": "GOOGLE_API_KEY",
     "languages": ["zh"],
     "throttle_sec": 0
