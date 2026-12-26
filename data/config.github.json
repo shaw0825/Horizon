@@ -4,7 +4,7 @@
     "model": "gemini-3.5-flash-lite",
     "api_key_env": "GOOGLE_API_KEY",
     "languages": ["zh"],
-    "throttle_sec": 0
+    "throttle_sec": 4.5
   },
   "collection": {
     "time_window_hours": 24
@@ -23,6 +23,27 @@
         "enabled": true,
         "category": "ai-ml",
         "profile": "tech-blog"
+      },
+      {
+        "name": "Veeam Official Blog",
+        "url": "https://www.veeam.com/blog/feed",
+        "enabled": true,
+        "category": "data-protection",
+        "profile": "tech-news"
+      },
+      {
+        "name": "Veeam Security Advisory",
+        "url": "https://www.veeam.com/services/open/kb/security-feed",
+        "enabled": true,
+        "category": "data-protection",
+        "profile": "tech-news"
+      },
+      {
+        "name": "Commvault Community",
+        "url": "https://community.commvault.com/feed/topics",
+        "enabled": true,
+        "category": "data-protection",
+        "profile": "tech-news"
       }
     ]
   },
