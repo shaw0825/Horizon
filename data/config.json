@@ -1,0 +1,40 @@
+{
+  "ai": {
+    "provider": "gemini",
+    "model": "gemini-2.0-flash",
+    "api_key_env": "GOOGLE_API_KEY",
+    "languages": ["zh"],
+    "throttle_sec": 0
+  },
+  "collection": {
+    "time_window_hours": 24
+  },
+  "sources": {
+    "hackernews": {
+      "enabled": true,
+      "fetch_top_stories": 30,
+      "min_score": 100,
+      "category": "tech"
+    },
+    "rss": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/atom/everything/",
+        "enabled": true,
+        "category": "ai-ml",
+        "profile": "tech-blog"
+      }
+    ]
+  },
+  "processing": {
+    "profiles_dir": "profiles",
+    "default_profile": "tech-news",
+    "profile_settings": {
+      "tech-news": { "threshold": 7.0, "topic_dedup": true },
+      "tech-blog": { "threshold": 6.0, "topic_dedup": false }
+    }
+  },
+  "digest": {
+    "max_items": 15
+  }
+}
