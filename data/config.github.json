@@ -68,7 +68,7 @@
     "request_body": {
       "msgtype": "markdown",
       "markdown": {
-        "content": "### #{message_title}\n> 日期：#{date} ｜ 精选：#{important_items}/#{all_items} 条 ｜ 状态：#{result}\n\n#{summary?limit=1100&split=\n\n}\n\n👉 [点击查看完整中文日报](https://shaw0825.github.io/Horizon/)"
+        "content": "### #{message_title}\n> 日期：#{date} ｜ 精选：#{important_items}/#{all_items} 条 ｜ 状态：#{result}\n\n#{summary?limit=1100&split=\n\n}\n\n👉 [点击查看完整中文日报](https://shaw0825.github.io/Horizon/)\n完整链接：https://shaw0825.github.io/Horizon/"
       }
     }
   }
