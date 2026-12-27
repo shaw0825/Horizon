@@ -3,7 +3,7 @@ name: Daily Horizon Summary
 on:
   schedule:
     # GitHub scheduled workflows use UTC. 00:00 UTC is 08:00 Asia/Shanghai.
-    - cron: '0 0,12 * * *'
+    - cron: '17 0,12 * * *'
   workflow_dispatch:      # Allow manual trigger
 
 jobs:
