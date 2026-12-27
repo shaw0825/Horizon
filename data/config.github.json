@@ -57,5 +57,19 @@
   },
   "digest": {
     "max_items": 15
+  },
+  "webhook": {
+    "enabled": true,
+    "url_env": "HORIZON_WEBHOOK_URL",
+    "delivery": "summary",
+    "platform": "generic",
+    "layout": "markdown",
+    "languages": ["zh"],
+    "request_body": {
+      "msgtype": "markdown",
+      "markdown": {
+        "content": "### #{message_title}\n> 日期：#{date} ｜ 精选：#{important_items}/#{all_items} 条 ｜ 状态：#{result}\n\n#{summary?limit=1100&split=\n\n}\n\n👉 [点击查看完整中文日报](https://shaw0825.github.io/Horizon/)"
+      }
+    }
   }
 }
