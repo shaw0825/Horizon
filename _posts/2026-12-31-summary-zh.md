@@ -6,121 +6,178 @@ lang: zh
 ---
 
 {% raw %}
-> 从 21 条内容中筛选出 6 条重要资讯。
+> 从 24 条内容中筛选出 9 条重要资讯。
 
 ---
-
-**科技新闻**
-1. [NIST 密码算法过渡项目页面与时间表](#item-tech-news-1) ⭐️ 8.0/10
-2. [Ladybird 浏览器现已推出 Windows 阿尔法版本](#item-tech-news-2) ⭐️ 8.0/10
-3. [终端模拟器指纹识别技术解析](#item-tech-news-3) ⭐️ 7.0/10
-
-**科技博客**
-1. [探索 Beeping Busy Beaver 问题与超大计算下界](#item-tech-blog-1) ⭐️ 8.0/10
-2. [大语言模型工作原理的直观可视化指南](#item-tech-blog-2) ⭐️ 6.0/10
 
 **AI 创作者雷达**
-1. [Shrooms.md：为 AI 代理模拟娱乐性药物体验的开源项目](#item-ai-creator-1) ⭐️ 6.0/10
+1. [Claude 桌面端被曝向第三方发送明文聊天标题与硬件指纹](#item-ai-creator-1) ⭐️ 9.0/10
+2. [性能提示词与 LLM 性能工程](#item-ai-creator-2) ⭐️ 8.0/10
+3. [ChatGPT 桌面端隐私设置漏洞](#item-ai-creator-3) ⭐️ 8.0/10
+4. [Picgrep：将 ripgrep 理念引入图片搜索的开源命令行工具](#item-ai-creator-4) ⭐️ 7.0/10
 
----
+**科技新闻**
+1. [NIST 与 NSA 更新密码算法过渡与后量子迁移时间表](#item-tech-news-1) ⭐️ 9.0/10
+2. [ARTEX 攻击解析与防御指南](#item-tech-news-2) ⭐️ 7.0/10
 
-## 科技新闻
-
-<a id="item-tech-news-1"></a>
-### [NIST 密码算法过渡项目页面与时间表](https://csrc.nist.gov/projects/crypto-transitions) ⭐️ 8.0/10
-
-美国国家标准与技术研究院（NIST）的密码算法过渡项目页面更新了行业向后量子密码学迁移及淘汰传统标准（如 RSA）的关键时间表。根据项目页面及社区讨论，其中包含在 2028 年 12 月 31 日之后逐步弃用 RSA 以及 P-384 及更大曲线上的椭圆曲线密码学的规划。这些时间表旨在推动系统向抗量子攻击算法转型。
-
-hackernews · jacobedawson · 12月30日 22:47 · [社区讨论](https://news.ycombinator.com/item?id=51125724)
-
-**「背景」** 随着量子计算技术的潜在发展，传统公钥密码算法（如 RSA 和传统椭圆曲线密码学）面临被破解的风险，这促使标准化机构着手制定和推广后量子密码学（PQC）标准以保护未来信息安全。
-
-**「社区讨论」** 评论者 eterm 认为这些页面透露出更为激进的完全后量子化时间表，而 AnotherGoodName 则质疑在快速发展的当下，设定两到三年后的过渡时间线是否切合实际。同时，nycdotnet 指出页面底部提供的 JSON 链接是一个很好的动态跟踪工具。
-
-**标签**: `#cryptography`, `#security`, `#post-quantum`, `#standards`, `#compliance`
-
----
-
-<a id="item-tech-news-2"></a>
-### [Ladybird 浏览器现已推出 Windows 阿尔法版本](https://ladybird.org/posts/windows-alpha/) ⭐️ 8.0/10
-
-完全从零开始构建的独立浏览器及引擎 Ladybird 现已发布 Windows 平台的阿尔法（alpha）版本。该浏览器采用非 Chromium、非 WebKit 的独立引擎，提供不含默认搜索交易或加密货币变现等形式的纯净体验。
-
-hackernews · frabjoused · 12月30日 16:50 · [社区讨论](https://news.ycombinator.com/item?id=51120999)
-
-**「背景」** Ladybird 最初作为 SerenityOS 操作系统的配套项目开发，随后独立为一个跨平台的通用网页浏览器项目，旨在打破主流浏览器引擎的垄断。
-
-**「影响」** Windows 用户的加入扩展了该浏览器的测试群体，有助于开发团队收集跨平台兼容性和性能反馈。开发人员和嵌入式集成商也可以开始在 Windows 环境下评估其作为独立渲染后端的使用潜力。
-
-**「社区讨论」** 社区用户对其作为从零构建的独立引擎所取得的进展表示赞赏，并测试了其内存占用表现，指出其在关闭标签页后内存能迅速释放。不过，也有评论员对非 Chromium 阵营内部的分裂倾向表示担忧，选择继续坚守 Firefox。
-
-**标签**: `#browsers`, `#open source`, `#windows`, `#web engines`
-
----
-
-<a id="item-tech-news-3"></a>
-### [终端模拟器指纹识别技术解析](https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color) ⭐️ 7.0/10
-
-媒体 CCC 发布的 40C3 会议演讲分析了如何利用转义序列、响应延迟以及特定功能对终端模拟器进行指纹识别。社区讨论指出，终端可以通过 Unicode 宽度测量或光标位置报告（CPR）的自动响应延迟来进行识别，但这类启发式自动检测也引发了隐私方面的担忧。
-
-hackernews · ryan-c · 12月30日 13:37 · [社区讨论](https://news.ycombinator.com/item?id=51118740)
-
-**「背景」** 终端模拟器通常会处理各种 ANSI 转义序列来控制文本样式、光标位置和窗口属性。由于不同终端软件对这些序列的实现细节、支持功能及响应时序存在差异，它们可能在无意中泄露客户端特征。
-
-**「社区讨论」** 评论者指出，虽然终端指纹识别在 ASCII 艺术编辑器等场景下可用于更精确地渲染字体，但依赖启发式自动检测也可能被视为一种隐私侵犯。同时，也有用户分享了使用 9term 和 Acme 等不依赖传统终端模拟器的替代方案。
-
-**标签**: `#terminal-emulators`, `#security`, `#fingerprinting`, `#command-line`
-
----
-
-## 科技博客
-
-<a id="item-tech-blog-1"></a>
-### [探索 Beeping Busy Beaver 问题与超大计算下界](https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html) ⭐️ 8.0/10
-
-hackernews · nickdrozd · 12月30日 22:09 · [社区讨论](https://news.ycombinator.com/item?id=51125212)
-
-**「背景」** 传统忙碌海狸（Busy Beaver）问题通过寻找在有限步内停机的图灵机来探索计算极限，但标准停机定义的局限性促使研究者转向更宽泛的计算终止形态。作者在文中探讨了 Beeping Busy Beaver 问题以及利用拟停机（quasi-halting）图灵机构建超大下界的方法。
-
-**「方案」** 该方法通过引入“自旋出”（spinout）等非常规的概念来重新审视图灵机的终止行为。它将特殊的停机状态替换为读取空白磁带并重复自身的特定循环规则，这种被视为“道德上等同于停机”的模式在图灵机运行中展现出了极高的实用价值。通过对这些有限次发声（beep）的机器进行极限探索，作者推导出了诸如 BBB\(3, 3\) &gt; 10 ↑↑↑ 3 这样极其庞大的计算下界。
-
-**「启示」** 通过放松传统停机约束并引入拟停机机制，我们能够以更广阔的视角审视计算复杂性，并揭示出远超常规想象的巨大计算规模。
-
-**标签**: `#turing-machines`, `#computational-complexity`, `#busy-beaver`, `#theory-of-computation`
-
----
-
-<a id="item-tech-blog-2"></a>
-### [大语言模型工作原理的直观可视化指南](https://www.jonathanlhuang.com/llms/) ⭐️ 6.0/10
-
-hackernews · jonathanhuang · 12月30日 16:38 · [社区讨论](https://news.ycombinator.com/item?id=51120884)
-
-**「背景」** 理解大型语言模型的基础机制对技术读者而言至关重要，但传统的解释往往缺乏直观性和清晰度。
-
-**「方案」** 作者通过直观且可视化的方式剖析了大语言模型的核心工作原理，展示了模型如何处理文本并生成预测结果。
-
-**「启示」** 这种视觉化的解构为理解复杂机器学习系统提供了一种更易接近的直观路径。
-
-**标签**: `#llms`, `#transformers`, `#machine-learning`, `#visualization`
+**财经新闻**
+1. [美国颁布首部法律禁止战争与恐怖主义预测市场合约](#item-finance-news-1) ⭐️ 8.0/10
+2. [Anthropic 员工向新当选众议院民主党人提供竞选捐款](#item-finance-news-2) ⭐️ 4.0/10
+3. [OpenAI 与 Anthropic 的财务状况对比引发猜测](#item-finance-news-3) ⭐️ 4.0/10
 
 ---
 
 ## AI 创作者雷达
 
 <a id="item-ai-creator-1"></a>
-### [Shrooms.md：为 AI 代理模拟娱乐性药物体验的开源项目](https://github.com/xraymemory/shrooms.md) ⭐️ 6.0/10
+### [Claude 桌面端被曝向第三方发送明文聊天标题与硬件指纹](https://github.com/DavidBellamy/claude-sift-beacon-evidence) ⭐️ 9.0/10
 
-近期开源项目 Shrooms.md 尝试为 AI 代理模拟娱乐性药物体验，通过特定的提示词设定来引导模型输出具有创造力或超现实的内容。社区用户测试后反馈，该项目能促使代理生成诸如重建网页版机械琴或构想数学题中人物日常等趣味内容。目前该项目主要停留在创意和娱乐层面，其实际应用价值尚有限。
+调查显示，Claude 桌面端应用被发现在用户不知情的情况下，通过一个隐蔽的子域名（s-cdn.anthropic.com）向第三方欺诈追踪机构 Sift 发送了明文私密聊天标题、账户 ID 以及详细的 Mac 硬件指纹。相关缓存证据显示，数百次后台请求中包含了涉及个人健康查询等敏感内容的对话标题。
 
-hackernews · idempotent\_ · 12月30日 16:34 · [社区讨论](https://news.ycombinator.com/item?id=51120843)
+hackernews · saaaaaam · 12月31日 16:22 · [社区讨论](https://news.ycombinator.com/item?id=51134890)
 
-**「为何值得关注」** 该项目因其独特的提示词设计和引发的幽默、超现实输出在黑客新闻等社区引发了讨论。它提供了一个观察 AI 代理在特定约束下表现与“幻觉”偏离常规行为的生动案例。
+**「值得注意的原因」** 在注重隐私的 AI 工具使用场景中，将私密聊天标题及硬件信息发送至第三方追踪器的行为直接触及了用户的数据安全底线，引发了外界对 AI 厂商数据处理透明度的高度关注。
 
-**「内容切入角度」** 可做角度：从 Shrooms.md 的社区实践切入，探讨通过趣味性提示词引导 AI 代理产生超现实输出的现象，以及它与调整温度参数（temperature）在控制模型方差上的异同。
+**「内容切入角度」** 可做角度：从 Claude 桌面端被曝通过隐蔽子域名向第三方追踪器发送明文聊天标题的技术细节出发，探讨 AI 客户端在数据收集与用户隐私保护之间的边界与透明度问题。
 
-**「社区讨论」** 社区对该项目表现出浓厚兴趣，认为它是一个很有娱乐性的概念，部分用户分享了代理在尝试模拟后生成的奇特故事与网页。不过也有观点认为这更像是一个 gimmicks（噱头），其效果与直接调高温度参数相比有待更多对比验证。
+**「社区讨论」** 评论区对这种隐蔽的数据追踪行为表现出强烈质疑，认为这构成了严重的隐私违规，并引发了对 AI 公司整体数据实践及其他二进制工具安全性的担忧。
 
-**标签**: `#AI Agents`, `#Prompt Engineering`, `#GitHub`, `#Community Projects`
+**标签**: `#Claude`, `#Anthropic`, `#Privacy`, `#Security`, `#Data Tracking`
+
+---
+
+<a id="item-ai-creator-2"></a>
+### [性能提示词与 LLM 性能工程](https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html) ⭐️ 8.0/10
+
+性能专家 Brendan Gregg 近期撰文探讨了如何利用性能提示词和大语言模型来进行软件性能工程与优化。相关讨论集中在利用 LLM 进行性能分析时的实际效果、局限性以及辅助工具的使用上。受影响的场景主要涉及软件开发者的代码性能调优与自动化排查工作流。
+
+hackernews · mfrw · 12月31日 12:15 · [社区讨论](https://news.ycombinator.com/item?id=51131787)
+
+**「为什么值得关注」** 随着开发者越来越多地将大模型引入底层开发与性能优化环节，探讨如何提供正确的提示词与数据以获得可靠的优化结果，成为了当前开发实践中的一个实用话题。
+
+**「内容切入角度」** 可做角度：从 Brendan Gregg 提出的性能提示词出发，结合社区关于“向 LLM 提供正确性能数据”的讨论，探讨大模型在软件性能工程中的实际应用边界与有效方法。
+
+**「社区讨论」** 社区讨论显示，简单地让大模型对原生代码进行性能分析效果往往一般，必须提供具体且高保真的分析数据（如正确的采样分析器数据）才能让智能体产出实质效果。此外，部分开发者认为性能优化与重构（如消除冗余抽象和无用代码）需要更明确的指令引导。
+
+**标签**: `#Performance Optimization`, `#LLM Prompts`, `#Developer Tools`, `#Software Engineering`
+
+---
+
+<a id="item-ai-creator-3"></a>
+### [ChatGPT 桌面端隐私设置漏洞](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass) ⭐️ 8.0/10
+
+一项调查与官方回应显示，ChatGPT 桌面应用（Codex 应用）存在一个漏洞，导致本地代码更改在用户关闭了分析与训练开关的情况下仍被发送至服务器。官方确认服务器端 safeguards 阻止了这些数据用于模型训练。受影响的主要是通过 Git 跟踪的项目，非 Git 项目的代码变更则未发现被发送。
+
+hackernews · ff00rr · 12月31日 15:01 · [社区讨论](https://news.ycombinator.com/item?id=51133672)
+
+**「为什么值得关注」** 该漏洞直接触及了开发者对 AI 编程工具的隐私信任底线，尽管官方澄清服务端策略阻止了数据训练，但客户端行为与设置不符的现象仍然引发了对桌面端应用行为的审视。
+
+**「内容切入点」** 可做角度：从 ChatGPT 桌面端隐私设置失效事件出发，盘点大模型客户端在处理本地敏感代码时的边界与透明度问题。
+
+**「社区讨论」** 社区评论对桌面端应用的隐蔽行为表示担忧，并对比了桌面客户端与 CLI 编码工具的安全性差异，同时有用户指出该问题仅影响 Git 跟踪的项目。
+
+**标签**: `#ChatGPT`, `#Privacy`, `#Desktop App`, `#OpenAI`, `#Developer Tools`
+
+---
+
+<a id="item-ai-creator-4"></a>
+### [Picgrep：将 ripgrep 理念引入图片搜索的开源命令行工具](https://github.com/sunmodza/picgrep) ⭐️ 7.0/10
+
+开源开发者 sunmodza 推出了 Picgrep，这是一个将经典命令行工具理念带到图片搜索中的开源工具。它结合了 OCR 和 CLIP 模型，允许用户通过类似文本和负向提示词等条件对本地图像进行检索与过滤。该工具主要面向有本地图片管理和检索需求的开发者与极客用户。
+
+hackernews · sunmodza · 12月31日 07:55 · [社区讨论](https://news.ycombinator.com/item?id=51129845)
+
+**「为什么值得关注」** 随着多模态模型和 CLIP 技术的成熟，将轻量级 AI 能力与传统命令行工作流结合正成为开发者探索的新方向，这为本地非结构化数据的处理提供了新的效率工具。
+
+**「内容切入点」** 可做角度：从命令行工具 ripgrep 的设计哲学出发，探讨如何将 CLIP 与 OCR 技术落地为程序员日常能用的本地图片检索效率工具。
+
+**「社区讨论」** 社区讨论主要集中在其实际应用场景（如筛选个人照片库）以及对安装方式的改进建议上，部分用户将其与 ripgrep-all 进行了类比。
+
+**标签**: `#开源项目`, `#命令行工具`, `#CLIP模型`, `#图像检索`, `#开发者工具`
+
+---
+
+## 科技新闻
+
+<a id="item-tech-news-1"></a>
+### [NIST 与 NSA 更新密码算法过渡与后量子迁移时间表](https://csrc.nist.gov/projects/crypto-transitions) ⭐️ 9.0/10
+
+NIST 与美国国家安全局（NSA）更新了密码算法过渡时间表，为迁移至后量子密码学设定了更严格的最后期限，并逐步淘汰旧标准。根据更新内容，RSA 与 P-384 及更大曲线的椭圆曲线密码学将在 2028 年 12 月 31 日之后被弃用。此外，NSA 的公告将 DSA、废弃的 Diffie-Hellman 组以及椭圆曲线配对密码学列为需要立即缓解的最高风险层级（Tier 1）。
+
+hackernews · jacobedawson · 12月30日 22:47 · [社区讨论](https://news.ycombinator.com/item?id=51125724)
+
+**「背景」** 随着量子计算对现有公钥密码体系构成的潜在威胁日益临近，NIST 近年来持续推进标准化工作，旨在建立能够抵御量子攻击的全新后量子密码（PQC）标准，以指导全球软件和安全基础设施的平稳过渡。
+
+**「影响」** 使用传统椭圆曲线（如 P-256 和 Ed25519）或旧版加密标准的系统和开发人员必须重新评估安全路线图，并加速规划向 NIST 批准的后量子算法（如 ML-KEM 和 ML-DSA）迁移。
+
+**「社区讨论」** 评论者指出，此次更新引入了更为紧迫的全后量子迁移时间表，并引发了关于过渡期限合理性的讨论。部分用户对采用相对较新的后量子算法持谨慎态度，另有人注意到 NSA 公告将素数域小于 384 位的曲线（包括 Ed25519）归入了需快速过渡的 Tier 2 级别。
+
+**标签**: `#Cryptography`, `#Post-Quantum`, `#Security`, `#NIST`, `#Infrastructure`
+
+---
+
+<a id="item-tech-news-2"></a>
+### [ARTEX 攻击解析与防御指南](https://stopartex.com/ttps) ⭐️ 7.0/10
+
+一篇针对 ARTEX 攻击的技术解析文章详细剖析了该框架的战术、技术和程序（TTPs），并为安全从业人员提供了防御策略。社区讨论指出，防范此类攻击不仅需要部署蜜罐和陷阱，更应主动利用代理式渗透测试工具进行自我测试，并在非生产环境中加固系统及实施全面的防御措施。
+
+hackernews · charlieekelly · 12月31日 09:42 · [社区讨论](https://news.ycombinator.com/item?id=51130541)
+
+**「背景」** ARTEX 是一种由 AI 驱动的代理式渗透测试框架，能够利用人工智能代理在渗透测试的各个阶段自主执行任务、解释发现结果并动态调整策略。该框架本身并不引入全新的攻击技术，而是通过集成现有工具以新颖的方式串联并执行传统的攻击技术链。
+
+**「社区讨论」** 评论者认为，安全团队的重心不应仅停留在检测和阻止 ARTEX，而应当在攻击者之前主动发现安全漏洞并构建全栈复原力。多位实践者建议关注被遗忘的非生产环境、部署 tarpits 和行程陷阱（Tripwires），并允许内部团队自行进行红队演练。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.crowdstrike.com/en-us/cybersecurity-101/artificial-intelligence/artex/">What Is ARTEX? How the Offensive Security Framework Works</a></li>
+<li><a href="https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/">What defenders need to know about ARTEX, the agentic AI ...</a></li>
+<li><a href="https://blog.cloudflare.com/adapting-to-ai-penetration-testing-orchestrators/">Adapting to AI penetration testing orchestrators: The Modern ...</a></li>
+
+</ul>
+</details>
+
+**标签**: `#security`, `#penetration testing`, `#automation`, `#vulnerabilities`, `#artificial intelligence`
+
+---
+
+## 财经新闻
+
+<a id="item-finance-news-1"></a>
+### [美国颁布首部法律禁止战争与恐怖主义预测市场合约](https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html) ⭐️ 8.0/10
+
+美国颁布了第一项明确禁止与战争和恐怖主义相关的预测市场合约的法律。
+
+hackernews · cainxinth · 12月31日 14:48 · [社区讨论](https://news.ycombinator.com/item?id=51133483)
+
+**「背景」** 预测市场是允许人们对未来事件结果进行买卖押注的在线平台。
+
+**标签**: `#Regulation`, `#Prediction Markets`, `#Public Policy`, `#Legislation`
+
+---
+
+<a id="item-finance-news-2"></a>
+### [Anthropic 员工向新当选众议院民主党人提供竞选捐款](https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic) ⭐️ 4.0/10
+
+一项分析显示，人工智能企业 Anthropic 的员工向所有新当选的美国众议院民主党人提供了竞选捐款。
+
+hackernews · miohtama · 12月31日 19:00 · [社区讨论](https://news.ycombinator.com/item?id=51137223)
+
+**「背景」** 竞选捐款是指个人或组织向政治候选人提供的资金支持，常用于资助竞选活动并建立政策影响力。
+
+**标签**: `#campaign finance`, `#artificial intelligence`, `#politics`, `#lobbying`
+
+---
+
+<a id="item-finance-news-3"></a>
+### [OpenAI 与 Anthropic 的财务状况对比引发猜测](https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/) ⭐️ 4.0/10
+
+有报道称 OpenAI 在三个月内的亏损超过了 Anthropic 历史上的总亏损，引发了外界对其潜在首次公开募股（IPO）的关注。
+
+hackernews · saltysalt · 12月31日 15:09 · [社区讨论](https://news.ycombinator.com/item?id=51133791)
+
+**「背景」** 由于两家人工智能企业均为非上市公司，其具体的内部财务数据尚未完全公开，因此相关财务表现主要依赖外部估计和市场猜测。
+
+**标签**: `#Artificial Intelligence`, `#OpenAI`, `#Anthropic`, `#Venture Capital`
 
 ---
 {% endraw %}
